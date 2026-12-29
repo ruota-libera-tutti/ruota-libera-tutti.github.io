@@ -105,7 +105,7 @@ Il Bike Park è un'esperienza da vivere insieme. Durante i sabati ci ritaglierem
 
 1. **Inviate le due richieste**
    * Compilate la [Richiesta di iscrizione al Bike Park](https://forms.gle/qKgzHdKsMuP8dSZB7).
-   * Compilate la [Richiesta di tesseramento 2027](https://ruota-libera-tutti.github.io/tesseramento) per il bambino o la bambina.
+   * Compilate la [Richiesta di tesseramento 2027](https://ruota-libera-tutti.github.io/tesseramento) per il bambino o la bambina. Ricordiamo che la tessera del 2026 non è valida a partire da gennaio 2027 a prescindere da quando è stata fatta. 
 2. **La nostra risposta**
    * Una volta ricevute entrambe, vi invieremo nel più breve tempo possibile una mail con la conferma di partecipazione e tutte le indicazioni per il primo giorno, compreso l'orario del turno in cui presentarvi.
 
