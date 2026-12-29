@@ -4,14 +4,14 @@ title: Bologna Bike Park RLT 2027 - 6ª Edizione (Inverno)
 date: 2027-01-23 10:30:00 +0100
 categories: bike-park
 excerpt: Dal 23 gennaio riparte il Bike Park di RLT al DumBO. 5 sabati per avviare bambine e bambini all'uso consapevole della bici, giocando e divertendosi...insieme, anche d'inverno!
-cover: assets/images/bikeparkk.jpeg
+cover: assets/images/bikeparkinverno.png
 ---
 
 🗓️ Quando: dal 23 gennaio al 20 marzo 2027 - sabato mattina dalle 10.30 alle 12.30 (un sabato ogni due, le date esatte qui sotto!)
 📍 Dove: [DumBO (Via C. Casarini 19, Bologna)](https://maps.app.goo.gl/qzuBPA6Q6JbNBnjU6)
 
 **Per partecipare:**
-👉 [Modulo Iscrizione Bike Park Inverno 2027](LINK_FORM_ISCRIZIONE)
+👉 [Modulo Iscrizione Bike Park Inverno 2027](https://forms.gle/qKgzHdKsMuP8dSZB7)
 👉 [Modulo Tessera associativa 2027](https://ruota-libera-tutti.github.io/tesseramento)
 
 ---
@@ -104,7 +104,7 @@ Il Bike Park è un'esperienza da vivere insieme. Durante i sabati ci ritaglierem
 ## 🚀 Come iscriversi (in 2 semplici passi)
 
 1. **Inviate le due richieste**
-   * Compilate la [Richiesta di iscrizione al Bike Park](LINK_FORM_ISCRIZIONE).
+   * Compilate la [Richiesta di iscrizione al Bike Park](https://forms.gle/qKgzHdKsMuP8dSZB7).
    * Compilate la [Richiesta di tesseramento 2027](https://ruota-libera-tutti.github.io/tesseramento) per il bambino o la bambina.
 2. **La nostra risposta**
    * Una volta ricevute entrambe, vi invieremo nel più breve tempo possibile una mail con la conferma di partecipazione e tutte le indicazioni per il primo giorno, compreso l'orario del turno in cui presentarvi.
