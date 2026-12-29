@@ -88,8 +88,8 @@ Segnatevi questi sabati:
 ## 💶 Costi
 
 La quota copre l'intero percorso (potete partecipare a tutte le date che riuscite):
-* 🐣 **Early bird (se vi iscrivete entro il 10 gennaio):** 40 € a bimbo/a
-* 🎟️ **Dall'11 gennaio in poi:** 50 € a bimbo/a
+* 🐣 **Early bird (se vi iscrivete entro il 6 gennaio):** 40 € a bimbo/a
+* 🎟️ **Dall'7 gennaio in poi:** 50 € a bimbo/a
 
 A questa si aggiunge la **tessera associativa da 10 €**, valida per tutto l'anno solare: anche chi era tesserato nel 2026 deve rinnovarla per il 2027. Trovate tutti i dettagli nella [pagina dedicata al tesseramento](https://ruota-libera-tutti.github.io/tesseramento).
 
