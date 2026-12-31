@@ -4,7 +4,7 @@ title: Bologna Bike Park RLT 2027 - 6ª Edizione (Inverno)
 date: 2027-01-23 10:30:00 +0100
 categories: bike-park
 excerpt: Dal 23 gennaio riparte il Bike Park di RLT al DumBO. 5 sabati per avviare bambine e bambini all'uso consapevole della bici, giocando e divertendosi...insieme, anche d'inverno!
-cover: assets/images/bikeparkinverno2.png
+cover: assets/images/bikeparkinverno3.png
 ---
 
 🗓️ Quando: dal 23 gennaio al 20 marzo 2027 - sabato mattina dalle 10.30 alle 12.30 (un sabato ogni due, le date esatte qui sotto!)
