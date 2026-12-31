@@ -61,7 +61,7 @@ Ad accompagnare i bimbi c'è la squadra di RLT al completo: educatori, istruttor
 
 ## 📅 Le date in agenda
 
-Ci vediamo il sabato mattina al DumBO, organizzati in due turni (10.30 - 11.20 e 11.30 - 12.20). Vi assegneremo noi il turno con la mail di conferma di partecipazione.
+Ci vediamo il sabato mattina al DumBO, organizzati in due turni (10.30 - 11.30 e 11.30 - 12.30). Vi assegneremo noi il turno con la mail di conferma di partecipazione.
 
 Segnatevi questi sabati:
 * ❄️ **23 gennaio**
