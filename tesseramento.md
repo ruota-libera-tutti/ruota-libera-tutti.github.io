@@ -3,7 +3,7 @@ layout: page
 title: Diventa Socio/a di Ruota Libera Tutti! 🚀 🚲
 ---
 
-Unisciti a noi! Il tesseramento è valido dal 01.01.2026 al 31.12.2026. Basta compilare il form cliccando qui sotto:
+Unisciti a noi! Il tesseramento è valido dal 01.01.2027 al 31.12.2027. Basta compilare il form cliccando qui sotto:
 
 <div style="    display: flex;justify-content: center;padding: 12px;border: solid 1px #444;border-radius: 5px;">
     <a href="https://114mch5e.forms.app/ruota-libera-tutti">
@@ -20,7 +20,7 @@ Può essere agonistico, non agonistico o di buona salute. Alla scadenza, inviare
 Basta effetuare un bonifico di 10 euro a:
     - IBAN: IT20N0707236591000000743750
     - da intestare a: *Ruota Libera Tutti Asd*
-    - causale: *Quota associativa 2026 tuo nome tuo cognome*.
+    - causale: *Quota associativa 2027 tuo nome tuo cognome*.
 
 Al termine dell'operazione, riceverai una mail di conferma con la tessera digitale. Ritira poi alla prima occasione utile quella magnetica.
 
